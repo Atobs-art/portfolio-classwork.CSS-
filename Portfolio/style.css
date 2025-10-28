@@ -1,0 +1,18 @@
+body {
+  background-color: yellowgreen;
+  color: black;
+  background-image: url("./image/13579.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+h1 {
+  background-color: yellow;
+  color: black;
+}
+
+h3 {
+  background-color: aqua;
+  color: black;
+}
